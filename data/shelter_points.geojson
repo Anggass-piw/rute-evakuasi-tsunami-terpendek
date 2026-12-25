@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shelter SMPN 1",
+        "capacity": 800
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.772,
+          -6.140000000000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gedung Serbaguna",
+        "capacity": 1200
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.784,
+          -6.19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lapangan Merdeka",
+        "capacity": 2000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.76,
+          -6.13
+        ]
+      }
+    }
+  ]
+}
